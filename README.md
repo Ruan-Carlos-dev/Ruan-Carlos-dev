@@ -4,7 +4,7 @@
 
 ### Analista de QA · Automação de Testes (E2E, API & Contrato)
 
-📍 Piauí, Brasil
+<img src="assets/icons/map-pin.svg" width="14" height="14" alt="" /> Piauí, Brasil
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ruan%20Carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruan-carlos-0bb544344)
 [![E-mail](https://img.shields.io/badge/E--mail-ruancarlosdejesus0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruancarlosdejesus0@gmail.com)
@@ -17,7 +17,7 @@ Profissional de **Qualidade de Software (QA)** focado em automação de testes e
 
 ---
 
-## 🚀 Projetos Públicos em Destaque
+## <img src="assets/icons/folder-git.svg" width="20" height="20" alt="" /> Projetos Públicos em Destaque
 
 ### 1. [ServeRest QA Portfolio](https://github.com/Ruan-Carlos-dev/serverest-qa-portfolio) — Automação E2E + API & Contrato
 
@@ -62,7 +62,7 @@ Assistente local somente leitura desenvolvido em **Python** para acompanhar tick
 
 ---
 
-## 🛠️ Stack & Ferramentas
+## <img src="assets/icons/layers.svg" width="20" height="20" alt="" /> Stack & Ferramentas
 
 | Categoria | Tecnologias |
 | :--- | :--- |
@@ -73,7 +73,7 @@ Assistente local somente leitura desenvolvido em **Python** para acompanhar tick
 
 ---
 
-## 🎯 Práticas de Qualidade Aplicadas
+## <img src="assets/icons/shield-check.svg" width="20" height="20" alt="" /> Práticas de Qualidade Aplicadas
 
 - **Pirâmide de testes equilibrada:** base larga e veloz em API/contrato + camada E2E enxuta focada nos fluxos críticos do usuário.
 - **Testes determinísticos e independentes:** massa isolada criada via API, execução paralela sem colisões e teardown automático.
