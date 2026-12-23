@@ -6,7 +6,7 @@
 
 <img src="assets/icons/map-pin.svg" width="14" height="14" alt="" /> Piauí, Brasil
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ruan%20Carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruan-carlos-0bb544344)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ruan%20Carlos-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ruancarlos-qa)
 [![E-mail](https://img.shields.io/badge/E--mail-ruancarlosdejesus0%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruancarlosdejesus0@gmail.com)
 
 </div>
@@ -50,15 +50,6 @@ Assistente local somente leitura desenvolvido em **Python** para acompanhar tick
 - **Acompanhamento nativo:** consulta tickets em aberto monitorados via *Watch* no Jira Cloud, sem alterar estado nem permissões no board.
 - **Alertas em tempo real (polling 60s):** notifica comentários novos/editados, menções diretas, atribuições e mudanças de status com link direto para o comentário.
 - **Informes agendados e segurança:** resumo diário configurável por usuário e armazenamento local das credenciais do Jira criptografado com **Fernet (`cryptography`)** em SQLite.
-
----
-
-### Outros Repositórios Públicos (Fundamentos & Prática)
-
-| Projeto | Linguagem | Descrição |
-| :--- | :---: | :--- |
-| [MinhaCalculadoraPyhon](https://github.com/Ruan-Carlos-dev/MinhaCalculadoraPyhon) | Python | Calculadora de terminal modularizada para prática de lógica, controle de fluxo e histórico de operações. |
-| [crud_cadastro](https://github.com/Ruan-Carlos-dev/crud_cadastro) | Python | Protótipo CLI de busca e manipulação de cadastros em memória com normalização de acentos (`unicodedata`). |
 
 ---
 
